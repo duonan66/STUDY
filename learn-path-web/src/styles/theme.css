@@ -1,0 +1,91 @@
+/* 全站统一色板：低饱和、留白、语义色只表达状态 */
+:root {
+  --lp-primary: #4a7c9e;
+  --lp-primary-light: #eaf2f6;
+  --lp-accent: #5fa88b;
+  --lp-accent-light: #eaf5f0;
+  --lp-warn: #d9a05b;
+  --lp-warn-light: #fbf3e7;
+  --lp-danger: #c96a6a;
+  --lp-danger-light: #fbefef;
+  --lp-text: #2f3a40;
+  --lp-text-secondary: #6b7b84;
+  --lp-border: #e2e8ec;
+  --lp-bg: #f7f9fa;
+  --lp-surface: #ffffff;
+}
+
+body {
+  background: var(--lp-bg);
+  color: var(--lp-text);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Element UI 主色覆盖 */
+.el-button--primary {
+  background-color: var(--lp-primary);
+  border-color: var(--lp-primary);
+}
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: #5d8dab;
+  border-color: #5d8dab;
+}
+.el-button--text {
+  color: var(--lp-primary);
+}
+.el-link.el-link--primary {
+  color: var(--lp-primary);
+}
+.el-radio__input.is-checked .el-radio__inner,
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: var(--lp-primary);
+  border-color: var(--lp-primary);
+}
+.el-tabs__item.is-active,
+.el-tabs__item:hover {
+  color: var(--lp-primary);
+}
+.el-tabs__active-bar {
+  background-color: var(--lp-primary);
+}
+.el-step__head.is-process,
+.el-step__title.is-process {
+  color: var(--lp-primary);
+  border-color: var(--lp-primary);
+}
+.el-select-dropdown__item.selected {
+  color: var(--lp-primary);
+}
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+  background-color: var(--lp-primary);
+}
+.el-tag {
+  border-color: var(--lp-border);
+}
+.el-tag--success {
+  background: var(--lp-accent-light);
+  border-color: #cfe3da;
+  color: #3d7a62;
+}
+.el-tag--warning {
+  background: var(--lp-warn-light);
+  border-color: #eed9bd;
+  color: #9a6a2f;
+}
+.el-tag--danger {
+  background: var(--lp-danger-light);
+  border-color: #edcccc;
+  color: #a04a4a;
+}
+.el-progress-bar__inner {
+  background-color: var(--lp-primary);
+}
+.el-loading-spinner .path {
+  stroke: var(--lp-primary);
+}
+.el-card {
+  border-color: var(--lp-border);
+  border-radius: 10px;
+}
